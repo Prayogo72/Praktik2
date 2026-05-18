@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Tracking</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/vue@2"></script>
+
+</head>
+
+<body>
+
+<div id="app" class="container">
+
+  <h1>Tracking DO</h1>
+
+  <input
+    type="text"
+    v-model="nomorDO"
+    placeholder="Masukkan Nomor DO"
+    @keyup.enter="cariDO"
+  >
+
+  <div class="button-group">
+  <button @click="cariDO">
+    Cari
+  </button>
+  <a href="index.html">
+    <button>
+      Kembali
+    </button>
+  </a>
+  </div>
+
+  <div v-if="hasil">
+    <h3>Hasil Tracking</h3>
+    <p>Nama: {{ hasil.nama }}</p>
+    <p>NIM: {{ hasil.nim }}</p>
+    <p>Status: {{ hasil.status }}</p>
+    <p>Ekspedisi: {{ hasil.ekspedisi }}</p>
+    <p>Tanggal Kirim: {{ hasil.tanggalKirim }}</p>
+    <p>Paket: {{ hasil.paket }}</p>
+    <p>Total: Rp {{ hasil.total }}</p>
+    <h3>Status Perjalanan</h3>
+
+    <ul>
+  <li
+    v-for="item in hasil.perjalanan"
+  >
+    {{ item.waktu }} -
+    {{ item.keterangan }}
+  </li>
+    </ul>
+  </div>
+
+  <div v-else-if="dicari">
+    <p>Data tidak ditemukan</p>
+  </div>
+
+</div>
+
+<script src="js/dataBahanAjar.js"></script>
+<script src="js/tracking-app.js"></script>
+
+<footer class="watermark">
+  Dodong Prayogo | 053793569
+</footer>
+
+</body>
+</html>

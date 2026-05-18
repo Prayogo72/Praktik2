@@ -1,0 +1,90 @@
+body{
+  font-family: Arial;
+  background:#f0f2f5;
+}
+
+a{
+  text-decoration:none;
+}
+
+.container{
+  width:500px;
+  margin:auto;
+  margin-top:50px;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:5px;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  background:#3498db;
+  color:white;
+  border-radius:5px;
+  margin:10px;
+  cursor:pointer;
+}
+
+input, select{
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+table, th, td{
+  border:1px solid #ccc;
+}
+
+th{
+  background:#3498db;
+  color:white;
+}
+
+th, td{
+  padding:10px;
+}
+
+.button-group{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-top:20px;
+}
+
+.hasil-box{
+  margin-top:25px;
+  padding:20px;
+  background:#f8f9fa;
+  border-radius:10px;
+  text-align:left;
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.hasil-box p{
+  margin:8px 0;
+}
+
+.watermark {
+  position: fixed;
+  bottom: 10px;        
+  left: 50%;           
+  transform: translateX(-50%); 
+  font-size: 12px;     
+  color: #555;
+  opacity: 0.5;        
+  pointer-events: none; 
+}
